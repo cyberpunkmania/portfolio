@@ -2,12 +2,14 @@
 
 <img src="assets/portrait.webp" width="160" alt="3D portrait of Lloyd Tony Katila">
 
-I build for the places people already are: on a call, in a WhatsApp chat, or on a phone without mobile data.
+I build for the places people already are: on a call, in a WhatsApp chat, or in an app they open every day.
 
 ## Selected builds
 
 - **Florih Assistant · In development.** Voice-first business onboarding with workflow capture and a test call before rollout.
 - **WhatsApp commerce · In design.** Vaxlyn Commerce ordering: catalogue, numbered chat cart, and M-Pesa checkout connected to the merchant POS.
+- **Avela · Product build.** Flutter earned-wage access app with secure onboarding and a backend eligibility check for advance requests.
+- **Hepi Music · Product build.** Flutter listener app, React web admin, and separate upload and transcoding services.
 - **Event Club checkout · Shipped.** Optional email step in USSD ticket checkout. Both paths verified live and 93 automated tests passed.
 - **SavorPak · Review build.** Flutter and Django delivery app with a sale calendar that follows the selected month.
 
