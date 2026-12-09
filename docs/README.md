@@ -10,7 +10,7 @@ I build for the places people already are: on a call, in a WhatsApp chat, or in 
 - **WhatsApp commerce · In design.** Vaxlyn Commerce ordering: catalogue, numbered chat cart, and M-Pesa checkout connected to the merchant POS.
 - **Avela · Product build.** Flutter earned-wage access app with secure onboarding and a backend eligibility check for advance requests.
 - **Hepi Music · Product build.** Flutter listener app, React web admin, and separate upload and transcoding services.
-- **Event Club checkout · Shipped.** Optional email step in USSD ticket checkout. Both paths verified live and 93 automated tests passed.
+- **USSD & MuTech Reseller · Implemented.** Implemented the company’s USSD flows and built a dedicated MuTech reseller USSD channel to sell the company’s USSD extensions.
 - **SavorPak · Review build.** Flutter and Django delivery app with a sale calendar that follows the selected month.
 
 ## Run locally
