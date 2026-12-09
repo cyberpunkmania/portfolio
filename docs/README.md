@@ -8,9 +8,9 @@ I build for the places people already are: on a call, in a WhatsApp chat, or in 
 
 - **Florih Assistant · In development.** Voice-first business onboarding with workflow capture and a test call before rollout.
 - **WhatsApp commerce · In design.** Vaxlyn Commerce ordering: catalogue, numbered chat cart, and M-Pesa checkout connected to the merchant POS.
-- **Avela · Product build.** Flutter earned-wage access app with secure onboarding and a backend eligibility check for advance requests.
+- **Avela · Product build.** Flutter earned-wage access app with secure onboarding and a backend eligibility check for advance requests. [Avela website](https://www.avela.co.ke/)
 - **Hepi Music · Product build.** Flutter listener app, React web admin, and separate upload and transcoding services.
-- **USSD & MuTech Reseller · Implemented.** Implemented the company’s USSD flows and built a dedicated MuTech reseller USSD channel to sell the company’s USSD extensions.
+- **USSD & MuTech Reseller · Implemented.** I implemented the company’s USSD service and built a separate USSD menu for MuTech resellers. The reseller menu lets partners sell the company’s USSD extensions directly from their phones.
 - **SavorPak · Review build.** Flutter and Django delivery app with a sale calendar that follows the selected month.
 
 ## Run locally
